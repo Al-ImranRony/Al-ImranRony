@@ -1,25 +1,24 @@
 <h1 align="center">Hi there, 👋 Peace be upon you !</h1>
 
 ```
-Meet an iOS developer, a python and blockchain enthusiast from Bangladesh, who love to create and code 🤝
+iOS engineer from Bangladesh with 5.5+ years shipping photo, video and utility apps in Swift, SwiftUI and UIKit 🤝
 ```
 
 
 <p align="left"> <a href="https://twitter.com/imran_r0ny" target="blank"><img src="https://img.shields.io/twitter/follow/imran_r0ny?logo=twitter&style=for-the-badge" alt="imran_r0ny" /></a>  -  <a href="https://imranrony.pages.dev" target="blank"><img src="https://img.shields.io/badge/iRony-Website-yellowgreen" /></a>  -  <a href="https://www.linkedin.com/in/imran-rony/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> </p>
 
-👨‍💻 Currently, I'm working on **an image processing based iOS app**
+👨‍💻 Currently, I lead **Blur Photo Editor** at TwinBit: 4.5★ from 39K ratings worldwide
 
-🤝 Looking for help about learning - **Software-Architecture and Blockchain development**
+🤝 Open to **Senior iOS Engineer roles**: remote, hybrid or on-site
 
-🔭 Developing skills on Swift, Python with Problem solving and Personal project -- **Pigeon-MailBot**
+🔭 Building **[QA-Proof](https://github.com/Al-ImranRony/qa-proof-marketplace)**, a Claude Code skill that automates most of an iOS QA pass
 
-👯 Looking to collaborate on projects based on -- **SwiftUI-iOS & CryptoWallet-NFT**
+👯 Looking to collaborate on **iOS apps in Swift and SwiftUI, and Claude Code tooling**
 
 🖥️ All of my projects are available at - <a href="https://imranrony.pages.dev" target="blank"><img src="https://img.shields.io/badge/portfolio-Website-%2318A303" /></a>
 
-💬 Ask me about new technologies with different ideas, I want to share knowledge of **Blockchain, Cryptocurrency, IoT, NFT etc.**
+💬 Ask me about **Swift, photo and video editing on iOS, and AI-native development with Claude Code**
 
-🌱 I’m currently learning  -  ![iOS](https://img.shields.io/badge/SWIFTUI-yellowgreen?logo=ios&logoColor=black) 
 <!--  [![Apple](https://img.shields.io/badge/-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)](https://stackoverflow.com/users/5650328/adeel) -->
 
 📄 You can get to know about my experience here  -  [![LibreOffice](https://img.shields.io/badge/Resume-Profile-%2318A303?logo=LibreOffice&logoColor=white)](https://imranrony.pages.dev/assets/Imran-Rony-iOS-Resume.pdf)
