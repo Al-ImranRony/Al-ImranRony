@@ -15,14 +15,14 @@ Meet an iOS developer, a python and blockchain enthusiast from Bangladesh, who l
 
 👯 Looking to collaborate on projects based on -- **SwiftUI-iOS & CryptoWallet-NFT**
 
-🖥️ All of my projects are available at - <a href="https://al-imranrony.github.io/portfolio/" target="blank"><img src="https://img.shields.io/badge/portfolio-Website-%2318A303" /></a>
+🖥️ All of my projects are available at - <a href="https://imranrony.pages.dev" target="blank"><img src="https://img.shields.io/badge/portfolio-Website-%2318A303" /></a>
 
 💬 Ask me about new technologies with different ideas, I want to share knowledge of **Blockchain, Cryptocurrency, IoT, NFT etc.**
 
 🌱 I’m currently learning  -  ![iOS](https://img.shields.io/badge/SWIFTUI-yellowgreen?logo=ios&logoColor=black) 
 <!--  [![Apple](https://img.shields.io/badge/-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)](https://stackoverflow.com/users/5650328/adeel) -->
 
-📄 You can get to know about my experience here  -  [![LibreOffice](https://img.shields.io/badge/Resume-Profile-%2318A303?logo=LibreOffice&logoColor=white)](https://drive.google.com/file/d/12u0yyLzdusYEc1AE5pIy8rjkv8SNgjm0/view?usp=sharing&authuser=0)
+📄 You can get to know about my experience here  -  [![LibreOffice](https://img.shields.io/badge/Resume-Profile-%2318A303?logo=LibreOffice&logoColor=white)](https://imranrony.pages.dev/assets/Imran-Rony-iOS-Resume.pdf)
 
  🧧   [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imranrony687@gmail.com)  🤙   [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=01687024647&text&type=phone_number)  📲   [![Messenger](https://img.shields.io/badge/Messenger-00B2FF?style=for-the-badge&logo=messenger&logoColor=white)](https://www.facebook.com/imran.rony.3591)
 
